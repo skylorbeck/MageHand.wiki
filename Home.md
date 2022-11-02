@@ -1,0 +1,1 @@
+Welcome to the MageHand wiki! This is a WIP. 
